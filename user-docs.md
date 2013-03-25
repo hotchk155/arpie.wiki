@@ -106,3 +106,6 @@ Controls the MIDI channel for output (1 through 16)
 
 ## TRAN (MIDI Output Transpose)
 Transpose the MIDI output. LED4 is no transpose, so buttons represent -3. -2, -1, 0, +1, +2 through +12
+
+## MIDI Panic
+Hold the CHAN button for longer than 2 seconds to send NOTE OFF for every note (0-127) on the selected output channel
