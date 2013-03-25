@@ -1,1 +1,1 @@
-Welcome to the arpie wiki!
+https://github.com/hotchk155/arpie/wiki/Using-ARPIE
