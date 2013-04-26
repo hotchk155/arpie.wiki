@@ -1,6 +1,18 @@
+Start by taking your base PCB (Printed Circuit Board), as shown below
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01828.JPG?raw=true">
+We will start by soldering resistors R1, R2, R3 and R4. These are 220 ohm resistors which have a colour code of red-red-brown. In your kit the tape holding each set of resistors has been labelled with the resistor value.
+Lets start by separating the four resistors from their tape and bending the legs as shown
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01830.jpg?raw=true">
+
+Take a 220 ohm resistor and pass the legs through the holes in the board for resistor R1 (Resistors do not have a specific polarity and can be soldered "either way round"). Push the resistor flush to the board and bend the legs out slightly to hold it in place while you turn the board over to solder them.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01833.JPG?raw=true">
+
+Before you start soldering, make sure the tip of your iron is clean and up to temperature. Melt a little solder on to the tip to "tin" it. Use a soldering sponge or wire wool tip cleaner to remove excess solder leaving a thin silvery layer of solder on the tip. 
+
+Bring the tip of the iron to where the leg of the resistor emerges from the hole on the underneath of the board and, at the same time, bring the end of your solder wire to where the iron tip,resistor leg, and PCB hole all meet each other. Don't melt the solder directly on to the tip of the iron but rather melt it at the point where the iron tip touches the component leg. This should take at most 1-2 seconds. Remove the solder wire and continue to apply heat to the joint for about 1 second. You should see that the molten solder gets "sucked" into the plated PCB hole, forming a good connection. Remove heat and allow the joint to cool naturally for a few seconds (don't blow on it). The final joint should be bright and shiny, not dull or grey.
+
+Use your wire wool tip cleaner or sponge to keep the tip of the iron clean. Clean excess solder from the tip every time you make a solder joint and re-tin it frequently. A clean, well tinned tip is the key to making good consistent solder joints.
+
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01834.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01835.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01839.jpg?raw=true">
