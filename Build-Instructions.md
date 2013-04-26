@@ -36,7 +36,7 @@ D3 is a chunky rectifier in a black and silver package. The same principle appli
 Next we will add the crystal (X1) and its two 33pF load capacitors (C5, C6 - these are marked with the code "33")
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01846.jpg?raw=true">
 
-Solder the four 100nF bypass capacitors (C1, C2, C3, C4)
+Solder the four 100nF bypass capacitors (C1, C2, C3, C4). These have a "105" code.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01847.jpg?raw=true">
 
 Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins.
@@ -56,16 +56,40 @@ Solder the LEDs nice and flush to the board as shown
 Now we will add the IC (integrated circuit) sockets. These have a little notch at one end which indicates "this way up". You will also see the IC symbol on the board show a similar notch marking. Place the socket in the holes, aligning the notches. Strictly speaking a socket will work either way round, but the notch is a convention, there to help you when you come to insert the IC's into the sockets.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01856.jpg?raw=true">
 
-I recommend fitting the IC sockets one at a time. Turn the board over and solder two opposite corner pins of the socket. Now check the socket is flush against the board (you can re-heat the solder and press down if you need to adjust it). Once the socket is 
+I recommend fitting the IC sockets one at a time. Turn the board over and solder two opposite corner pins of the socket. Now check the socket is flush against the board (you can re-heat the solder and press down if you need to adjust it). Once the socket is flush on the board, solder the remaining pins.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01859.jpg?raw=true">
+
+Solder the three 8 pin sockets and the large 28 pin socket. Note that sockets are not strictly essential since we could solder the ICs directly to the board. However sockets allow us to easily replace an IC and also save them from the soldering heat (IC's can be heat sensitive). Since IC's tend to be the most expensive and sensitive components of a circuit, it is always a good idea to invest in sockets for them.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01860.jpg?raw=true">
+
+We still have some resistors to solder. We have left them until now because we will solder them in a vertical arrangement. The remaining resistors are
+
+R18 - 220 Ohm (red-red-brown code) resistor
+R13 - 10 kOhm (brown-black-orange code ) resistor
+R14, R15, R16, R17 - 1 kOhm (brown-black-red code) resistor
+
+We prepare them by bending one leg as shown below
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01861.jpg?raw=true">
+
+Use the outlines printed on the board as a guideline to put the longer leg through the hole marked for the body of the resistor as shown below.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01864.jpg?raw=true">
+
+The component outlines alternate the orientation of each vertical resistor. This helps prevent the legs of the resistors touching each other.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01865.jpg?raw=true">
+
+Now we'll solder the transistor TR1. This is a small black component with three legs, and a D-shaped case, which helps us to correctly orient the legs. Start by slightly bending out the centre leg as shown.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01867.jpg?raw=true">
+
+The symbol on the PCB aligns with the D-shape package. Make sure you align it correctly - a transistor has a polarity and won't work if soldered in the wrong way around
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01868.jpg?raw=true">
+
+The transistor will stand a few mm above the board when soldered. Avoid overheating the transistor when soldering it.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01870.jpg?raw=true">
+
+Now solder one of the 6mm tactile switches to the RESET button position making sure its flush to the board (once again it helps to start by soldering just 2 opposite corner legs then checking position and adjusting if needed before soldering the other legs)
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01871.jpg?raw=true">
+
+
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01872.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01876.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01877.jpg?raw=true">
