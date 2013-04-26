@@ -89,15 +89,28 @@ The transistor will stand a few mm above the board when soldered. Avoid overheat
 Now solder one of the 6mm tactile switches to the RESET button position making sure its flush to the board (once again it helps to start by soldering just 2 opposite corner legs then checking position and adjusting if needed before soldering the other legs)
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01871.jpg?raw=true">
 
-
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01872.jpg?raw=true">
+Next up, its the two electrolytic capacitors (C7 and C8). These have a specific polarity to observe. The anode (+) is the longer leg and also the capacitor package has  a white band marking the cathode. The symbol on the board indicates the anode hole with a + symbol.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01876.jpg?raw=true">
+
+Next we'll solder the 20 way socket. Again it helps to use gravity to hold the part in place while soldering. Start with soldering just 1 centre pin, then turn the board over and ensure the socket is flush to the board and parallel to the bottom edge of the board. This is vital for it to mate up correctly with the connector on the control surface board.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01877.jpg?raw=true">
+
+Now solder the DC power socket
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01878.jpg?raw=true">
+
+Place the 3 MIDI sockets in their holes and turn the board over. Start by soldering just the 2 centre pins of each socket so you can ensure it is flush to the board (Its important the the sockets are flat to the board to reduce strain on the solder connections when plugging/unplugging cables)
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01879.jpg?raw=true">
+
+Now add the voltage regulator, as shown
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01881.jpg?raw=true">
+
+Fit the battery holder, passing the three M2.5 bolts through 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01883.jpg?raw=true">
+
+Fit nuts to the bolts and tighten before soldering the battery connections and trimming the legs
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01886.jpg?raw=true">
+
+Now the fun starts! Our first sanity check is to insert a battery and ensure the power LED lights when we turn the slide switch on
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01887.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01891.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01894.jpg?raw=true">
