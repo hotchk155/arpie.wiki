@@ -121,12 +121,26 @@ Fit nuts to the bolts and tighten before soldering the battery connections and t
 
 Now the fun starts! Our first sanity check is to insert a battery and ensure the power LED lights when we turn the slide switch on
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01899.JPG?raw=true">
+
+Before we insert the ICs it is good to check the supply voltage to each. If you have a voltmeter, check the voltage between each pair of points shown below. Red is positive, Green is ground. In each case the voltage should be 5V when the battery power is on. You may see a small variation (e.g 5.02V) which is not a concern.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01901.jpg?raw=true">
+
+Turn off the power and carefully insert the PIC microcontroller (IC2) into its socket. Pay special attention to the notch on the end of the package, which should align with the corresponding notch on the board and socket. Switch on the power. LED2 next to the IC should blink rapidly 3 times, then settle into a cycle of one blink every 2-3 seconds.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01904.jpg?raw=true">
+
+Turn off power and insert the ATMega microcontroller (IC1) and the two 6N138 opto-isolators (IC3, IC4)
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01910.jpg?raw=true">
+
+Turn on the power. LED1 should start a steady blinking. LED2 should blink as before.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01915.jpg?raw=true">
+
+Now use four M3 bolts to attach the four 25mm threaded pillars to the four corners of the board
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01917.jpg?raw=true">
+
+Attach the rubber feet to the underneath of the board as shown. These are important to stop ARPIE scratching surfaces on which it is placed.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01919.jpg?raw=true">
+
+
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01920.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01921.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01922.jpg?raw=true">
