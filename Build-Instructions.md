@@ -1,3 +1,5 @@
+When soldering a PCB, it generally helps to solder lower height components first. This stops taller components getting in the way while working and lets us hold components in place for soldering by turning the board upside down on a flat surface and letting gravity be our third hand!
+
 Start by taking your base PCB (Printed Circuit Board), as shown below
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01828.JPG?raw=true">
 We will start by soldering resistors R1, R2, R3 and R4. These are 220 ohm resistors which have a colour code of red-red-brown. In your kit the tape holding each set of resistors has been labelled with the resistor value.
@@ -26,16 +28,35 @@ R11, R12, R19, R20 - 1 kOhm (brown-black-red code) resistor
 Your board should now look like this
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01839.jpg?raw=true">
 
-
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01840.JPG?raw=true">
+Now lets add the diodes. Unlike resistors, diodes DO have a polarity and need to be soldered a specific way around. Both the diode and the symbol representing its location on the PCB show a thick line marking one end of the diode (the Cathode)
+D1 and D2 are small signal diodes in a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board. Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron.
+D3 is a chunky rectifier in a black and silver package. The same principle applies for aligning and fitting it.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01841.jpg?raw=true">
+
+Next we will add the crystal (X1) and its two 33pF load capacitors (C5, C6 - these are marked with the code "33")
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01846.jpg?raw=true">
+
+Solder the four 100nF bypass capacitors (C1, C2, C3, C4)
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01847.jpg?raw=true">
+
+Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01849.jpg?raw=true">
+
+Now we will solder the diagnostic LEDs (LED1, LED2, LED3) to the board. I used green LEDs on the base board  and red LEDs on the control surface but feel free to mix and match the red and greed LEDs as you like (but dont mix them  with the blue LEDs).
+
+LEDs have two legs, one of which is longer than the other. The longer leg is the anode (+) terminal. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01852.jpg?raw=true">
+
+Note the symbol printed on the PCB clearly marks which hole is for the anode (+) leg. Like other diodes, LEDs do have a polarity and will not work if they are soldered in the wrong way around. They will also be a bitch to desolder, so make sure you get them right first time :) Once again avoid cooking LEDs for too long as they can be damaged by excessive heating.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01853.jpg?raw=true">
+
+Solder the LEDs nice and flush to the board as shown
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01854.jpg?raw=true">
+
+Now we will add the IC (integrated circuit) sockets. These have a little notch at one end which indicates "this way up". You will also see the IC symbol on the board show a similar notch marking. Place the socket in the holes, aligning the notches. Strictly speaking a socket will work either way round, but the notch is a convention, there to help you when you come to insert the IC's into the sockets.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01856.jpg?raw=true">
+
+I recommend fitting the IC sockets one at a time. Turn the board over and solder two opposite corner pins of the socket. Now check the socket is flush against the board (you can re-heat the solder and press down if you need to adjust it). Once the socket is 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01859.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01860.jpg?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01861.jpg?raw=true">
