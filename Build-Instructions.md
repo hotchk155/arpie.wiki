@@ -161,14 +161,29 @@ After switches are completely soldered, use side cutters to trim the legs nice a
 Now insert the blue LEDs in the holes. PLEASE remember to check the polarity carefully. The longer LED leg is the (+) terminal and should pass through the hole in the board labelled +
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01929.jpg?raw=true">
 
-I suggest that you bend the cathode LED flat to the back of the board while you solder the an
+I suggest that you bend the cathode LED flat to the back of the board while you solder the anode
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01931.jpg?raw=true">
+
+Then trim the anode leg. Before you solder the cathode leg check the LEDs are flat to the board. WARNING: Getting the blue LEDs aligned consistently and flush to the board is probably the most important thing for making your ARPIE look cool vs it looking a bit of a mess! It is really worth spending time on this part. Believe me I speak from experience :-\
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01932.jpg?raw=true">
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01933.JPG?raw=true">
+
+When the blue LEDs are soldered, add the four red indicator LEDs (or green if you took that road) 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01934.jpg?raw=true">
+
+Now the exciting bit.. start the drum roll... insert the 20 way long pin header strip into the socket on the base board. Orient it so the plastic support strip is at the bottom and push it down as far as it will go.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01936.jpg?raw=true">
+
+Place the control surface board on top of the standoff pillars so that the 20 way pin header emerges through the set of holes in the lower right of the control surface
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01938.jpg?raw=true">
+
+Insert two of the M3 bolts to hold the board in the correct orientation
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01939.jpg?raw=true">
+
+Solder the pins from the top and trim the excess legs with side-cutters (Wear eye protection - those bits of legs fly off like bullets!) 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01941.jpg?raw=true">
+
+Turn on the power - after a couple of seconds boot-up time, the blue LEDs should light up. This is a good time to ensure the LEDs are straight. If not you might still be able to reseat them with patience and care, but be careful of overheating the LEDs.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01943.jpg?raw=true">
+
+And finally - we are done!
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01945.jpg?raw=true">
