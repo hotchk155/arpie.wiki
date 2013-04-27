@@ -190,5 +190,5 @@ Solder the pins from the top and trim the excess legs with side-cutters (Wear ey
 Turn on the power - after a couple of seconds boot-up time, the blue LEDs should light up. This is a good time to ensure the LEDs are straight. If not you might still be able to reseat them with patience and care, but be careful of overheating the LEDs.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01943.jpg?raw=true">
 
-And finally - we are done!
+And finally - we are done. Get some MIDI gear plugged in an make some sounds!
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01945.jpg?raw=true">
