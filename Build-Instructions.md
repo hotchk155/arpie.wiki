@@ -1,6 +1,6 @@
-When soldering a PCB, it generally helps to solder lower height components first. This stops taller components getting in the way while working and lets us hold components in place for soldering by turning the board upside down on a flat surface and letting gravity be our third hand!
+When soldering a PCB, it generally helps to solder lower height components first. This stops the taller components getting in the way while we are working, and it lets us hold components in place for soldering by turning the board upside down on a flat surface and letting gravity be our third hand!
 
-Start by taking your base PCB (Printed Circuit Board), as shown below
+We will start with the base PCB (Printed Circuit Board), as shown below
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01828.JPG?raw=true">
 We will start by soldering resistors R1, R2, R3 and R4. These are 220 ohm resistors which have a colour code of red-red-brown. In your kit the tape holding each set of resistors has been labelled with the resistor value.
 Lets start by separating the four resistors from their tape and bending the legs as shown
@@ -14,30 +14,32 @@ Push the resistor flush to the board and bend the legs out slightly to hold it i
 
 Before you start soldering, make sure the tip of your iron is clean and up to temperature. Melt a little solder on to the tip to "tin" it. Use a soldering sponge or wire wool tip cleaner to remove excess solder leaving a thin silvery layer of solder on the tip. 
 
-Bring the tip of the iron to where the leg of the resistor emerges from the hole on the underneath of the board and, at the same time, bring the end of your solder wire to where the iron tip,resistor leg, and PCB hole all meet each other. Don't melt the solder directly on to the tip of the iron but rather melt it at the point where the iron tip touches the component leg. This should take at most 1-2 seconds. Remove the solder wire and continue to apply heat to the joint for about 1 second. You should see that the molten solder gets "sucked" into the plated PCB hole, forming a good connection. Remove heat and allow the joint to cool naturally for a few seconds (don't blow on it). The final joint should be bright and shiny, not dull or grey.
+Bring the tip of the iron to where the leg of the resistor emerges from the hole on the underneath of the board and, at the same time, bring the end of your solder wire to where the iron tip,resistor leg, and PCB hole all meet each other. Don't melt the solder directly on to the tip of the iron but rather melt it at the point where the iron tip touches the component leg. This should not longer than about 2-3 seconds. After applying the solder, remove the solder wire and continue to apply heat to the joint for about 1 second. You should see that the molten solder gets "sucked" into the plated PCB hole, forming a good  connection. Now remove heat and allow the joint to cool naturally for a few seconds (don't blow on it). The final joint should be bright and shiny, not dull or grey.
 
 Use your wire wool tip cleaner or sponge to keep the tip of the iron clean. Clean excess solder from the tip every time you make a solder joint and re-tin it frequently. A clean, well tinned tip is the key to making good consistent solder joints.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01835.jpg?raw=true">
 
 Lets continue solder all the resistors that are fitted flat to the board. These are 
-R1, R2, R3, R4 - 220 Ohm (red-red-brown code) resistor
-R5, R6, R7, R8 - 1.5 kOhm (brown-green-red code) resistor
-R9, R10 - 10 kOhm (brown-black-orange code ) resistor
-R11, R12, R19, R20 - 1 kOhm (brown-black-red code) resistor
+* R1, R2, R3, R4 - 220 Ohm (red-red-brown code) resistor
+* R5, R6, R7, R8 - 1.5 kOhm (brown-green-red code) resistor
+* R9, R10 - 10 kOhm (brown-black-orange code ) resistor
+* R11, R12, R19, R20 - 1 kOhm (brown-black-red code) resistor
 
 Your board should now look like this
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01839.jpg?raw=true">
 
 Now lets add the diodes. Unlike resistors, diodes DO have a polarity and need to be soldered a specific way around. Both the diode and the symbol representing its location on the PCB show a thick line marking one end of the diode (the Cathode)
-D1 and D2 are small signal diodes in a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board. Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron.
-D3 is a chunky rectifier in a black and silver package. The same principle applies for aligning and fitting it.
+* D1 and D2 are small signal diodes in a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board. Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron.
+* D3 is a larger rectifier diode in a black and silver package. The same principle applies for aligning and fitting it.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01841.jpg?raw=true">
 
 Next we will add the crystal (X1) and its two 33pF load capacitors (C5, C6 - these are marked with the code "33")
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01846.jpg?raw=true">
 
-Solder the four 100nF bypass capacitors (C1, C2, C3, C4). These have a "105" code.
+Solder the four 100nF bypass capacitors (C1, C2, C3, C4). These have a "105" code. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01847.jpg?raw=true">
+
+**NOTE:** An additional 100nF capacitor is provided that can optionally be soldered into position C9. This capacitor allows certain types of programmer to automatically reset the microcontroller for firmware uploads (so the RESET button does not need to be pressed manually). However not all programmers implement auto-reset and those that do can reset the microcontroller at inopportune times (such as when another USB device is plugged in to the computer). If in doubt, leave C9 off the board... you can always add it later.
 
 Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01849.jpg?raw=true">
@@ -50,7 +52,7 @@ LEDs have two legs, one of which is longer than the other. The longer leg is the
 Note the symbol printed on the PCB clearly marks which hole is for the anode (+) leg. Like other diodes, LEDs do have a polarity and will not work if they are soldered in the wrong way around. They will also be a bitch to desolder, so make sure you get them right first time :) Once again avoid cooking LEDs for too long as they can be damaged by excessive heating.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01853.jpg?raw=true">
 
-Solder the LEDs nice and flush to the board as shown
+Solder the LEDs nice and flush to the board as shown.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01854.jpg?raw=true">
 
 Now we will add the IC (integrated circuit) sockets. These have a little notch at one end which indicates "this way up". You will also see the IC symbol on the board show a similar notch marking. Place the socket in the holes, aligning the notches. Strictly speaking a socket will work either way round, but the notch is a convention, there to help you when you come to insert the IC's into the sockets.
@@ -64,9 +66,9 @@ Solder the three 8 pin sockets and the large 28 pin socket. Note that sockets ar
 
 We still have some resistors to solder. We have left them until now because we will solder them in a vertical arrangement. The remaining resistors are
 
-R18 - 220 Ohm (red-red-brown code) resistor
-R13 - 10 kOhm (brown-black-orange code ) resistor
-R14, R15, R16, R17 - 1 kOhm (brown-black-red code) resistor
+* R18 - 220 Ohm (red-red-brown code) resistor
+* R13 - 10 kOhm (brown-black-orange code ) resistor
+* R14, R15, R16, R17 - 1 kOhm (brown-black-red code) resistor
 
 We prepare them by bending one leg as shown below
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01861.jpg?raw=true">
@@ -80,7 +82,7 @@ The component outlines alternate the orientation of each vertical resistor. This
 Now we'll solder the transistor TR1. This is a small black component with three legs, and a D-shaped case, which helps us to correctly orient the legs. Start by slightly bending out the centre leg as shown.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01867.jpg?raw=true">
 
-The symbol on the PCB aligns with the D-shape package. Make sure you align it correctly - a transistor has a polarity and won't work if soldered in the wrong way around
+The symbol on the PCB aligns with the D-shape package. Make sure you align it correctly - a transistor has a polarity and won't work if soldered in the wrong way around.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01868.jpg?raw=true">
 
 The transistor will stand a few mm above the board when soldered. Avoid overheating the transistor when soldering it.
@@ -88,6 +90,8 @@ The transistor will stand a few mm above the board when soldered. Avoid overheat
 
 Now solder one of the 6mm tactile switches to the RESET button position making sure its flush to the board (once again it helps to start by soldering just 2 opposite corner legs then checking position and adjusting if needed before soldering the other legs)
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01871.jpg?raw=true">
+
+**NOTE: ** A 6-pin right angle header strip is provided that can be soldered to position ICSP1 (next to the reset switch). This allows a programmer to be plugged in to the board to upload new firmware to ARPIE without removing the control surface or microcontroller IC. However the header protrudes a few mm from the right edge of the board so attaching it is optional. If you dont have a programmer you may want to leave it off - you can always come back and add it later.
 
 Next up, its the two electrolytic capacitors (C7 and C8). These have a specific polarity to observe. The anode (+) is the longer leg and also the capacitor package has a white band marking the cathode. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01877.jpg?raw=true">
@@ -101,7 +105,7 @@ Next we'll solder the 20 way socket. Again it helps to use gravity to hold the p
 Start with soldering just 1 centre pin, then turn the board over and ensure the socket is flush to the board and parallel to the bottom edge of the board. This is vital for it to mate up correctly with the connector on the control surface board.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01881.jpg?raw=true">
 
-Now solder the DC power socket
+Now solder the DC power socket, starting by soldering just one pin then checking and adjusting the position before soldering the remaining two pins
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01883.jpg?raw=true">
 
 Place the 3 MIDI sockets in their holes and turn the board over. 
@@ -113,7 +117,7 @@ Start by soldering just the 2 centre pins of each socket so you can ensure it is
 Now add the voltage regulator, as shown
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01891.jpg?raw=true">
 
-Fit the battery holder, passing the three M2.5 bolts through 
+Fit the battery holder, passing the three M2.5 bolts through the holes in the battery holder and corresponding holes in the board.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01894.jpg?raw=true">
 
 Fit nuts to the bolts and tighten before soldering the battery connections and trimming the legs
@@ -187,3 +191,4 @@ Turn on the power - after a couple of seconds boot-up time, the blue LEDs should
 
 And finally - we are done!
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01945.jpg?raw=true">
+
