@@ -2,7 +2,8 @@ When soldering a PCB, it generally helps to solder lower height components first
 
 We will start with the base PCB (Printed Circuit Board), as shown below
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01828.JPG?raw=true">
-We will start by soldering resistors R1, R2, R3 and R4. These are 220 ohm resistors which have a colour code of red-red-brown. In your kit the tape holding each set of resistors has been labelled with the resistor value.
+
+Lets solder resistors R1, R2, R3 and R4. These are 220 ohm resistors which have a colour code of red-red-brown. In your kit the tape holding each set of resistors has been labelled with the resistor value.
 Lets start by separating the four resistors from their tape and bending the legs as shown
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01830.jpg?raw=true">
 
@@ -12,9 +13,9 @@ Take a 220 ohm resistor and pass the legs through the holes in the board for res
 Push the resistor flush to the board and bend the legs out slightly to hold it in place while you turn the board over to solder them.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01834.jpg?raw=true">
 
-Before you start soldering, make sure the tip of your iron is clean and up to temperature. Melt a little solder on to the tip to "tin" it. Use a soldering sponge or wire wool tip cleaner to remove excess solder leaving a thin silvery layer of solder on the tip. 
+Before you start soldering, make sure the tip of your iron is clean and up to temperature. Melt a little solder on to the tip to "tin" it. Use a soldering sponge or wire wool tip cleaner to remove excess solder leaving a thin bright silvery coating on the tip. 
 
-Bring the tip of the iron to where the leg of the resistor emerges from the hole on the underneath of the board and, at the same time, bring the end of your solder wire to where the iron tip,resistor leg, and PCB hole all meet each other. Don't melt the solder directly on to the tip of the iron but rather melt it at the point where the iron tip touches the component leg. This should not longer than about 2-3 seconds. After applying the solder, remove the solder wire and continue to apply heat to the joint for about 1 second. You should see that the molten solder gets "sucked" into the plated PCB hole, forming a good  connection. Now remove heat and allow the joint to cool naturally for a few seconds (don't blow on it). The final joint should be bright and shiny, not dull or grey.
+Bring the tip of the iron to where the leg of the resistor emerges from the hole and, at the same time, bring the end of your solder wire to where the iron tip,resistor leg, and PCB hole all meet each other. Don't melt the solder directly on to the tip of the iron but rather melt it at the point where the iron tip touches the component leg. This should not longer than about 2-3 seconds. After applying the solder, remove the solder wire and continue to apply heat to the joint for about 1 second. You should see that the molten solder gets "sucked" into the plated PCB hole, forming a good  connection. Now remove heat and allow the joint to cool naturally for a few seconds (don't blow on it). The final joint should be bright and shiny, not dull or grey.
 
 Use your wire wool tip cleaner or sponge to keep the tip of the iron clean. Clean excess solder from the tip every time you make a solder joint and re-tin it frequently. A clean, well tinned tip is the key to making good consistent solder joints.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01835.jpg?raw=true">
@@ -33,18 +34,18 @@ Now lets add the diodes. Unlike resistors, diodes DO have a polarity and need to
 * D3 is a larger rectifier diode in a black and silver package. The same principle applies for aligning and fitting it.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01841.jpg?raw=true">
 
-Next we will add the crystal (X1) and its two 33pF load capacitors (C5, C6 - these are marked with the code "33")
+Next we will add the crystal (X1) and the two 33pF ceramic capacitors C5 and C6 (These are marked with the code "33")
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01846.jpg?raw=true">
 
-Solder the four 100nF bypass capacitors (C1, C2, C3, C4). These have a "105" code. 
+Solder the four 100nF ceramic capacitors (C1, C2, C3, C4). These have a "105" code. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01847.jpg?raw=true">
 
 **NOTE:** An additional 100nF capacitor is provided that can optionally be soldered into position C9. This capacitor allows certain types of programmer to automatically reset the microcontroller for firmware uploads (so the RESET button does not need to be pressed manually). However not all programmers implement auto-reset and those that do can reset the microcontroller at inopportune times (such as when another USB device is plugged in to the computer). If in doubt, leave C9 off the board... you can always add it later.
 
-Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins.
+Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01849.jpg?raw=true">
 
-Now we will solder the diagnostic LEDs (LED1, LED2, LED3) to the board. I used green LEDs on the base board  and red LEDs on the control surface but feel free to mix and match the red and greed LEDs as you like (but dont mix them  with the blue LEDs).
+Now we will solder the diagnostic LEDs (LED1, LED2, LED3) to the board. I used green LEDs on the base board  and red LEDs on the control surface but feel free to mix and match the red and green LEDs as you like (but I advise against mixing them with the blue LEDs since those have quite different characteristics).
 
 LEDs have two legs, one of which is longer than the other. The longer leg is the anode (+) terminal. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01852.jpg?raw=true">
@@ -91,7 +92,7 @@ The transistor will stand a few mm above the board when soldered. Avoid overheat
 Now solder one of the 6mm tactile switches to the RESET button position making sure its flush to the board (once again it helps to start by soldering just 2 opposite corner legs then checking position and adjusting if needed before soldering the other legs)
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01871.jpg?raw=true">
 
-**NOTE: ** A 6-pin right angle header strip is provided that can be soldered to position ICSP1 (next to the reset switch). This allows a programmer to be plugged in to the board to upload new firmware to ARPIE without removing the control surface or microcontroller IC. However the header protrudes a few mm from the right edge of the board so attaching it is optional. If you dont have a programmer you may want to leave it off - you can always come back and add it later.
+**NOTE** A 6-pin right angle header strip is provided that can be soldered to position ICSP1 (next to the reset switch). This allows a programmer to be plugged in to the board to upload new firmware to ARPIE without removing the control surface or microcontroller IC. However the header protrudes a few mm from the right edge of the board so attaching it is optional. If you dont have a programmer you may want to leave it off - you can always come back and add it later.
 
 Next up, its the two electrolytic capacitors (C7 and C8). These have a specific polarity to observe. The anode (+) is the longer leg and also the capacitor package has a white band marking the cathode. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01877.jpg?raw=true">
@@ -191,4 +192,3 @@ Turn on the power - after a couple of seconds boot-up time, the blue LEDs should
 
 And finally - we are done!
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01945.jpg?raw=true">
-
