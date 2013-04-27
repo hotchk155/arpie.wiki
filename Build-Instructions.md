@@ -133,7 +133,7 @@ Before we insert the ICs it is good to check the supply voltage to each. If you 
 Turn off the power and carefully insert the PIC microcontroller (IC2) into its socket. Pay special attention to the notch on the end of the package, which should align with the corresponding notch on the board and socket. Switch on the power. LED2 next to the IC should blink rapidly 3 times, then settle into a cycle of one blink every 2-3 seconds.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01904.jpg?raw=true">
 
-Turn off power and insert the ATMega microcontroller (IC1) and the two 6N138 opto-isolators (IC3, IC4)
+Turn off power and insert the ATMega microcontroller (IC1) and the two 6N138 opto-isolators (IC3, IC4). The opto-isolators may have a "dimple" on their case in place of the the notch. Align the dimpled end of the IC with the notched end of the socket.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01910.jpg?raw=true">
 
 Turn on the power. LED1 should start a steady blinking. LED2 should blink as before.
