@@ -112,7 +112,7 @@ Now solder the DC power socket, starting by soldering just one pin then checking
 Place the 3 MIDI sockets in their holes and turn the board over. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01886.jpg?raw=true">
 
-Start by soldering just the 2 centre pins of each socket so you can ensure it is flush to the board (Its important the the sockets are flat to the board to reduce strain on the solder connections when plugging/unplugging cables)
+Start by soldering just the 2 centre pins of each socket so you can ensure it is flush to the board (Its important the the sockets are flat to the board to reduce strain on the solder connections when plugging/unplugging cables). When you are happy the sockets are flush, solder all remaining pins.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01887.jpg?raw=true">
 
 Now add the voltage regulator, as shown
