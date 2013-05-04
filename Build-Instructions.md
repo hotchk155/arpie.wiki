@@ -37,7 +37,7 @@ Now lets add the diodes. Unlike resistors, diodes DO have a polarity and need to
 Next we will add the crystal (X1) and the two 33pF ceramic capacitors C5 and C6 (These are marked with the code "33")
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01846.jpg?raw=true">
 
-Solder the four 100nF ceramic capacitors (C1, C2, C3, C4). These have a "105" code. 
+Solder the four 100nF ceramic capacitors (C1, C2, C3, C4). These have a "104" code. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01847.jpg?raw=true">
 
 **NOTE:** An additional 100nF capacitor is provided that can optionally be soldered into position C9. This capacitor allows certain types of programmer to automatically reset the microcontroller for firmware uploads (so the RESET button does not need to be pressed manually). However not all programmers implement auto-reset and those that do can reset the microcontroller at inopportune times (such as when another USB device is plugged in to the computer). If in doubt, leave C9 off the board... you can always add it later.
