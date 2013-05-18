@@ -60,3 +60,12 @@ If all the above works - congratulate yourself - you just built your own MIDI ar
 ### Blue LEDs flicker
 * Some flickering is normal, especially when an LED is showing a dim level. This is because the LEDs do actually flicker rapidly due to the multiplexed way they are driven. This should not usually be noticeable unless you are looking for it - or are especially sensitive to it. If this is a real problem for you please let me know - we can probably improve this by adjusting firmware settings.
 * If you are seeing erratic behaviour in general, not just with the LEDs, then check the battery is not flat, or power supply level is too low. Check solder joints and ensure the connector joining the top and bottom boards is firmly located. Ensure the IC's are seated properly in their sockets.
+
+## Device does not receive MIDI notes/external synch
+* Ensure that the ARPIE input channel is set correctly 
+* Ensure that controller device is set up to send notes/synch and (for notes) that the send channel matches the input channel on the ARPIE
+* For external synch issues, check that synch source is set to external and that the global options for synch settings are configured to use the required input source
+* Check the solder connections to the MIDI input sockets and ensure that all legs of the sockets are connected properly
+* Check opto-isolators IC3 and IC4 are oriented and inserted correctly
+* Check diodes D1 and D2 are oriented correctly
+* Check that microcontroller IC2 is inserted correctly. Diagnostic LED2 should flash 3 or 4 times on power up and should then blink periodically. IC2 is responsible for receiving the MIDI from the CLK socket.
