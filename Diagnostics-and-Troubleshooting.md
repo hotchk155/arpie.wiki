@@ -29,3 +29,6 @@ All good? Excellent. The one last test is of the MIDI synch input (the DIN socke
 * Now start up your MIDI clock source device. ARPIE's CLK LED should blink while the external clock is running and stop when it is not running
 
 If all the above works - congratulate yourself - you just built your own MIDI arpeggiator!
+
+### Troubleshooting
+coming shortly..
