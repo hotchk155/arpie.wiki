@@ -63,9 +63,16 @@ If all the above works - congratulate yourself - you just built your own MIDI ar
 
 ## Device does not receive MIDI notes/external synch
 * Ensure that the ARPIE input channel is set correctly 
-* Ensure that controller device is set up to send notes/synch and (for notes) that the send channel matches the input channel on the ARPIE
+* Ensure that controller device is set up to send notes/synch and (for notes) that the send channel on the controller matches the input channel on the ARPIE
+* The RX LED should blink as notes are received. If RX does not blink, but otherwise things seem to be working, check the orientation of the LED and if possible use a diode test mode on a multimeter to check the LED. Replace the LED.
+* Ensure MIDI lockout is not engaged (HOLD flashing). This mode causes ARPIE to ignore all input. Press HOLD to disengage, or power down/up.
 * For external synch issues, check that synch source is set to external and that the global options for synch settings are configured to use the required input source
 * Check the solder connections to the MIDI input sockets and ensure that all legs of the sockets are connected properly
 * Check opto-isolators IC3 and IC4 are oriented and inserted correctly
 * Check diodes D1 and D2 are oriented correctly
 * Check that microcontroller IC2 is inserted correctly. Diagnostic LED2 should flash 3 or 4 times on power up and should then blink periodically. IC2 is responsible for receiving the MIDI from the CLK socket.
+
+## Device does not send MIDI notes
+* Does the TX LED flash? If TX is flashing, ARPIE is trying to send MIDI data. Check the MIDI channel selected for ARPIE output matches the input channel of your synth. Check solder joints to the output MIDI socket and resistors R1-R4. Ensure IC1 is inserted correctly.
+* If the TX LED does not flash when notes are being sent, check the orientation of the LED and if possible use a diode test mode on a multimeter to check the LED. Replace the LED.
+
