@@ -1,6 +1,5 @@
-
 # OK I built it - so what now? How do I know if its working?
-
+# OK I built it - so what now? How do I know if its working?
 If you wish to run on a PP3 battery: Insert the battery and ensure nothing is connected to the DC input socket.
 
 If you wish to run on a DC suppy: Ensure the supply is a centre-positive 2.1mm barrel with a voltage of between 7 and 15V
