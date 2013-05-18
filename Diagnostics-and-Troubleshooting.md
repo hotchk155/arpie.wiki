@@ -61,7 +61,7 @@ If all the above works - congratulate yourself - you just built your own MIDI ar
 * Some flickering is normal, especially when an LED is showing a dim level. This is because the LEDs do actually flicker rapidly due to the multiplexed way they are driven. This should not usually be noticeable unless you are looking for it - or are especially sensitive to it. If this is a real problem for you please let me know - we can probably improve this by adjusting firmware settings.
 * If you are seeing erratic behaviour in general, not just with the LEDs, then check the battery is not flat, or power supply level is too low. Check solder joints and ensure the connector joining the top and bottom boards is firmly located. Ensure the IC's are seated properly in their sockets.
 
-## Device does not receive MIDI notes/external synch
+### Device does not receive MIDI notes/external synch
 * Ensure that the ARPIE input channel is set correctly 
 * Ensure that controller device is set up to send notes/synch and (for notes) that the send channel on the controller matches the input channel on the ARPIE
 * The RX LED should blink as notes are received. If RX does not blink, but otherwise things seem to be working, check the orientation of the LED and if possible use a diode test mode on a multimeter to check the LED. Replace the LED.
@@ -72,7 +72,7 @@ If all the above works - congratulate yourself - you just built your own MIDI ar
 * Check diodes D1 and D2 are oriented correctly
 * Check that microcontroller IC2 is inserted correctly. Diagnostic LED2 should flash 3 or 4 times on power up and should then blink periodically. IC2 is responsible for receiving the MIDI from the CLK socket.
 
-## Device does not send MIDI notes
+### Device does not send MIDI notes
 * Does the TX LED flash? If TX is flashing, ARPIE is trying to send MIDI data. Check the MIDI channel selected for ARPIE output matches the input channel of your synth. Check solder joints to the output MIDI socket and resistors R1-R4. Ensure IC1 is inserted correctly.
 * If the TX LED does not flash when notes are being sent, check the orientation of the LED and if possible use a diode test mode on a multimeter to check the LED. Replace the LED.
 
