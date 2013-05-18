@@ -92,7 +92,7 @@ The transistor will stand a few mm above the board when soldered. Avoid overheat
 Now solder one of the 6mm tactile switches to the RESET button position making sure its flush to the board (once again it helps to start by soldering just 2 opposite corner legs then checking position and adjusting if needed before soldering the other legs)
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01871.jpg?raw=true">
 
-**NOTE** A 6-pin right angle header strip is provided that can be soldered to position ICSP1 (next to the reset switch). This allows a programmer to be plugged in to the board to upload new firmware to ARPIE without removing the control surface or microcontroller IC. However the header protrudes a few mm from the right edge of the board so attaching it is optional. If you dont have a programmer you may want to leave it off - you can always come back and add it later.
+**NOTE** A 6-pin header strip is provided that can be soldered to position ICSP1 (next to the reset switch). This allows a programmer to be plugged in to the board to upload new firmware to ARPIE without removing the microcontroller (although the control surface will need to be removed). If you dont have a programmer you may want to leave it off - you can always come back and add it later.
 
 Next up, its the two electrolytic capacitors (C7 and C8). These have a specific polarity to observe. The anode (+) is the longer leg and also the capacitor package has a white band marking the cathode. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01877.jpg?raw=true">
