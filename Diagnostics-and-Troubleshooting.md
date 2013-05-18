@@ -3,7 +3,7 @@ If you wish to run on a PP3 battery: Insert the battery and ensure nothing is co
 
 If you wish to run on a DC suppy: Ensure the supply is a centre-positive 2.1mm barrel with a voltage of between 7 and 15V
 
-Switch on power using the switch on the left edge of the lower board. Slide the switch towards the back to switch on.
+Switch on power using the s on the left edge of the lower board. Slide the switch towards the back to switch on.
 
 * Power indicator LED3 should light immediately
 * Within a couple of seconds all blue LEDs should illuminate and the CLK indicator LED should start blinking
@@ -30,5 +30,33 @@ All good? Excellent. The one last test is of the MIDI synch input (the DIN socke
 
 If all the above works - congratulate yourself - you just built your own MIDI arpeggiator!
 
-### Troubleshooting
-coming shortly..
+### No activity. Power LED (beside the power switch) does not come on
+* If you are running from a battery, check that a DC adaptor is not plugged in. The DC supply socket disconnects the battery when a plug is inserted, even if the DC supply is off.
+* If you are running from DC supply ensure that the polarity is centre positive and the voltage is at least 7 volts.
+* Check that diode D3 is soldered correctly
+* Ensure the switch is power switch is soldered properly and is fully slid to the ON position
+
+### Power LED is on but nothing is working
+* check whether diagnostic LED1 and LED2 are flashing. If not, check the orientation of voltage regulator IC5 and electrolytic caps C7 and C8. 
+* Use a voltmeter to check between the ground (centre) and output (closest to C2) pins of IC5 which should read 5V. Check the voltage between  ground and IC5 input (closest to C1). This must be at least 7 volts for the regulator to function correctly.
+* If at least 7V is present on regulator IC5 input, but no voltage (or much less than 5V) on the output, suspect the regulator. Check orientation, solder joints etc. Replace regulator if needed.
+* Remove IC1,IC2,IC3,IC4 from the sockets and check the voltage present on the socket pins as described in the build instructions. If any voltage is missing, re-check solder joints and PCB tracks. Check for solder bridges (solder blobs shorting between pins or tracks)
+* Microcontrollers IC1 and IC2 are programmed to flash diagnostic LED1 and LED2 periodically to show they are alive. If the correct supply voltages are present, but one or both diagnostic LEDs do not light, check the LED orientation (and if possible check the LED with diode test function of a multimeter) to ensure the LED is healthy before suspecting the microcontroller. Please contact me if a microcontroller IC appears to be dead and we can try further diagnostics before deciding if a replacement is needed. All MCUs are tested before packing the kits, but they can be damaged by reverse/over voltage supply or by static electricity discharges.
+
+### No blue LEDs on
+* Check the connector joining the top and bottom boards is inserted correctly into its socket (It is possible to accidently insert just one row of pins, with the other row overhanging the socket. Check you have not done this) 
+* Check solder joints on the plug and socket
+* Check TR1 is oriented correctly
+* Re-check solder joints 
+* Replace the transistor
+
+### Individual Blue LED does not come on/comes on dim
+* Check the solder joints on the LED
+* Check the orientation of the malfunctining LED (The circular outline of LED bulb actually has a flat edge to mark the negative cathode). The cathode for each blue LED should be at the top (towards the back edge of the board)
+* If possible test the LED by connecting a multimeter on diode test mode directly to it to see if it lights
+* Replace the LED with an included spare
+* Check whether you also have issues with one more more of the menu switches. This could indicate an issue with a shift-register output (with one of the small IC's on the back of the control surface PCB). Please contact me for further diagnostics in this case.
+
+### Blue LEDs flicker
+* Some flickering is normal, especially when an LED is showing a dim level. This is because the LEDs do actually flicker rapidly due to the multiplexed way they are driven. This should not usually be noticeable unless you are looking for it - or are especially sensitive to it. If this is a real problem for you please let me know - we can probably improve this by adjusting firmware settings.
+* If you are seeing erratic behaviour in general, not just with the LEDs, then check the battery is not flat, or power supply level is too low. Check solder joints and ensure the connector joining the top and bottom boards is firmly located. Ensure the IC's are seated properly in their sockets.
