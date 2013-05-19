@@ -1,5 +1,5 @@
-
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit.JPG">
+Note: The control surface PCB has two pre-soldered SMT ICs and two 0805 capacitors on the reverse side<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit2.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit3.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit4.JPG">
