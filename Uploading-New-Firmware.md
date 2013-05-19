@@ -15,6 +15,7 @@ uses a four pin lead (made up of individual 1 pin cables). These connect to pins
 * WHITE WIRE - Serial Transmit (TXD on programmer, pin 3 on game board header)
 * BLUE WIRE - Power (5V on programmer, pin 4 on game board header)
 <br>
+<br>
 If your wires have different colours, use any convention you like. If your lead has a single 6 pin plug then connect this to the header. It might be neccessary to remove the control surface PCB to access the header and reset button. The control surface does not need to be attached during programming.<br>
 <br>
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog2.JPG?raw=true">
