@@ -29,5 +29,6 @@ Use the Arduino environment with Board Type "Arduino Duemilanova w/ATMega 328" t
 <br>
 If this is not working, please refer to the Troubleshooting page!
 <br>
+<br>
 You can check the firmware version installed on an ARPIE by holding the HOLD button while the device boots up (i.e. switch off/on or press reset). The version number is displayed as 4 binary coded decimal digits in a 99.99 format. The example below shows how version 1.03 is displayed<br>
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog4.JPG?raw=true">
