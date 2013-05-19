@@ -38,7 +38,12 @@
 * 1 off Control surface PCB
 * 1 off Main PCB
 
-
-<img src="https://raw.github.com/hotchk155/arpie/master/hardware/main.png">
-<img src="https://raw.github.com/hotchk155/arpie/master/hardware/main_sch.png"><img src="https://raw.github.com/hotchk155/arpie/master/hardware/control.png">
+### Schematics
+* Please check the github repo for EAGLE design files
+<img src="https://raw.github.com/hotchk155/arpie/master/hardware/main_sch.png">
 <img src="https://raw.github.com/hotchk155/arpie/master/hardware/control_sch.png">
+
+### Board Layouts
+* Please check the github repo for EAGLE design files
+<img src="https://raw.github.com/hotchk155/arpie/master/hardware/main.png">
+<img src="https://raw.github.com/hotchk155/arpie/master/hardware/control.png">
