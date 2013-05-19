@@ -6,4 +6,4 @@
 * [Diagnostics and Troubleshooting](https://github.com/hotchk155/arpie/wiki/Diagnostics-and-Troubleshooting)
 * [Hardware Information](https://github.com/hotchk155/arpie/wiki/Hardware-Information)
 * [User Quick Reference](https://github.com/hotchk155/arpie/blob/master/docs/quick%20ref.pdf?raw=true)
-* [User Guide (UNDER CONSTRUCTION)](https://github.com/hotchk155/arpie/blob/master/docs/arpie.pdf?raw=true)
+* [User Guide](https://github.com/hotchk155/arpie/blob/master/docs/arpie.pdf?raw=true)
