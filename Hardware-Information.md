@@ -37,3 +37,8 @@
 * 3 off M2.5 nut
 * 1 off Control surface PCB
 * 1 off Main PCB
+
+
+<img src="https://raw.github.com/hotchk155/arpie/master/hardware/main.png">
+<img src="https://raw.github.com/hotchk155/arpie/master/hardware/main_sch.png"><img src="https://raw.github.com/hotchk155/arpie/master/hardware/control.png">
+<img src="https://raw.github.com/hotchk155/arpie/master/hardware/control_sch.png">
