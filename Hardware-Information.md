@@ -1,21 +1,21 @@
 ### ARPIE Parts List
 
-* R1,R2, R3, R4, R18				220R carbon film resistor
-* R11, R12, R14, R15, R16, R17, R19, R20		1k carbon film resistor
-* R5, R6, R7, R8					1k5 carbon film resistor
-* R9, R10, R13					10k carbon film resistor
+* R1,R2, R3, R4, R18 - 220R carbon film resistor
+* R11, R12, R14, R15, R16, R17, R19, R20 - 1k carbon film resistor
+* R5, R6, R7, R8 - 1k5 carbon film resistor
+* R9, R10, R13 - 10k carbon film resistor
 				
-* C5, C6				33pF ceramic capacitor 2.5mm pitch
-* C1, C2, C3, C4, C9		100nF ceramic capacitor 2.5mm pitch
-* C7, C8				4u7 electrolytic capacitor
-* D1, D2				1N4148 small signal diode
-* D3				1N4001 rectifier diode
-* TR1				2N3904 general purpose NPN switching transistor
-* IC1				ATMEGA328P-PU microcontroller (with firmware)
-* IC2				PIC12F1822 microcontroller (with firmware)
-* IC3, IC4			6N138 (or 6N139) high speed optocoupler
-* IC5				7805 +5V regulator TO-220
-* X1				16MHz low profile crystal
+* C5, C6 - 33pF ceramic capacitor 2.5mm pitch
+* C1, C2, C3, C4, C9 - 100nF ceramic capacitor 2.5mm pitch
+* C7, C8 - 4u7 electrolytic capacitor
+* D1, D2 - 1N4148 small signal diode
+* D3 - 1N4001 rectifier diode
+* TR1 - 2N3904 general purpose NPN switching transistor
+* IC1 - ATMEGA328P-PU microcontroller (with firmware)
+* IC2 - PIC12F1822 microcontroller (with firmware)
+* IC3, IC4 - 6N138 (or 6N139) high speed optocoupler
+* IC5 - 7805 +5V regulator TO-220
+* X1 - 16MHz low profile crystal
 
 * 3 off 8-pin DIL socket
 * 1 off 28-pin DIL socket
