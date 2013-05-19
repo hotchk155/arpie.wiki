@@ -22,8 +22,8 @@ Before programming ensure that
 <br>
 Use the Arduino environment with Board Type "Arduino Duemilanova w/ATMega 328" to upload to the board. As soon as the status bar in the Arduino environment shows "Uploading" press the reset button on the main  board. Within a second or two the green "data" light on the programmer should illuminate and within a few more seconds you should have a "Done" message in the Arduino environment status bar.<br>
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog1.JPG?raw=true">
-<img src="https://github.com/hotchk155/arpie/blob/master/img/prog2.JPG?raw=true">
-<img src="https://github.com/hotchk155/arpie/blob/master/img/prog3.JPG?raw=true">
-<img src="https://github.com/hotchk155/arpie/blob/master/img/prog4.JPG?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog2.JPG?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog3.JPG?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog4.JPG?raw=true">
 <br>
 If this is not working, please refer to the Troubleshooting page!
