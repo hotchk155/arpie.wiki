@@ -7,4 +7,7 @@ Note: The control surface PCB has two pre-soldered SMT ICs and two 0805 capacito
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit6.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit7.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit8.JPG">
+<br>
+PCB Footprint for battery box is based on TruPower BH-9VP
+<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit9.JPG">
