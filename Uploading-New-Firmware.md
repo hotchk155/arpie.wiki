@@ -1,6 +1,8 @@
 The information on this page relates to the Silicon Labs CP2102 adaptor which I am selling on Tindie, however similar steps apply to other programmers (e.g. FTDI 5V USB2TTL Programming Cable). The information assumes you are already familiar with using the Arduino environment. If not please check [http://arduino.cc](http://arduino.cc) to download the free Arduino development environment and to view the setup instructions<br>
 <br>
-Before connecting the programmer you will need to download the drivers from the following URL
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog1.JPG?raw=true">
+<br>
+Before connecting CP2102 programmer you will need to download the drivers from the following URL
 [http://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx](http://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)<br>
 <br>
 Connect the programmer to a free USB socket on your computer and let the drivers install.<br>
@@ -15,15 +17,17 @@ uses a four pin lead (made up of individual 1 pin cables). These connect to pins
 <br>
 If your wires have different colours, use any convention you like. If your lead has a single 6 pin plug then connect this to the header. It might be neccessary to remove the control surface PCB to access the header and reset button. The control surface does not need to be attached during programming.<br>
 <br>
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog2.JPG?raw=true">
+<br>
 Before programming ensure that
 * All MIDI leads are disconnected
 * The ARPIE is powered by DC supply or battery
 * The ARPIE is switched ON
 <br>
 Use the Arduino environment with Board Type "Arduino Duemilanova w/ATMega 328" to upload to the board. As soon as the status bar in the Arduino environment shows "Uploading" press the reset button on the main  board. Within a second or two the green "data" light on the programmer should illuminate and within a few more seconds you should have a "Done" message in the Arduino environment status bar.<br>
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog1.JPG?raw=true">
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog2.JPG?raw=true">
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog3.JPG?raw=true">
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog4.JPG?raw=true">
 <br>
 If this is not working, please refer to the Troubleshooting page!
+<br>
+You can check the firmware version installed on an ARPIE by holding the HOLD button while the device boots up (i.e. switch off/on or press reset). The version number is displayed as 4 binary coded decimal digits in a 99.99 format. The example below shows how version 1.03 is displayed<br>
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog4.JPG?raw=true">
