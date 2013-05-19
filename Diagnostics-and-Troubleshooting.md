@@ -76,3 +76,32 @@ If all the above works - congratulate yourself - you just built your own MIDI ar
 * Does the TX LED flash? If TX is flashing, ARPIE is trying to send MIDI data. Check the MIDI channel selected for ARPIE output matches the input channel of your synth. Check solder joints to the output MIDI socket and resistors R1-R4. Ensure IC1 is inserted correctly.
 * If the TX LED does not flash when notes are being sent, check the orientation of the LED and if possible use a diode test mode on a multimeter to check the LED. Replace the LED.
 
+### Cannot upload new firmare
+* Make sure you have selected board type "Arduino Duemilanova w/ATMega 328"
+* Make sure you have the correct COM port selected
+* Make sure you have the correct drivers for your USB-TTL device
+* Try closing and re-opening the Arduino environment (especially if you have just connected USB-TTL device while Arduino environment is running)
+* Try rebooting your computer (especially if you have just installed drivers for a new USB-TTL device)
+* Check wiring between the USB-TTL device and the header on the board
+* Depending on the type of USB-TTL device you may need to reset the board when the Arduino environment shows "Uploading"
+* Locate and open boards.txt (within your Arduino installation in a hardware/arduino folder) 
+<pre>
+##############################################################
+atmega328.name=Arduino Duemilanove w/ ATmega328
+atmega328.upload.protocol=stk500
+atmega328.upload.maximum_size=30720
+atmega328.upload.speed=57600
+atmega328.bootloader.low_fuses=0xFF
+atmega328.bootloader.high_fuses=0xDA
+atmega328.bootloader.extended_fuses=0x05
+atmega328.bootloader.path=atmega
+atmega328.bootloader.file=ATmegaBOOT_168_atmega328.hex
+atmega328.bootloader.unlock_bits=0x3F
+atmega328.bootloader.lock_bits=0x0F
+atmega328.build.mcu=atmega328p
+atmega328.build.f_cpu=16000000L
+atmega328.build.core=arduino
+atmega328.build.variant=standard
+</pre>
+
+In this block, if your setting of **atmega328.upload.protocol** is set to **arduino** try changing to **stk500**. Save the file and restarted the Arduino environment.
