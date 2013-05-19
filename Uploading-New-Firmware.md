@@ -31,6 +31,7 @@ Use the Arduino environment with Board Type "Arduino Duemilanova w/ATMega 328" t
 <br>
 If you have an FTDI cable or other than supports automatic reset, you do not need to press the RESET button to start an upload. However you will need to have optional capacitor C9 in place on the main ARPIE board.
 <br>
+Please refer to the troubleshooting page for additional information.
 <br>
 You can check the firmware version installed on an ARPIE by holding the HOLD button while the device boots up (i.e. switch off/on or press reset). The version number is displayed as 4 binary coded decimal digits in a 99.99 format. The example below shows how version 1.03 is displayed<br>
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog4.JPG?raw=true">
