@@ -10,10 +10,10 @@ Connect the programmer to a free USB socket on your computer and let the drivers
 The programmer connects to the 6 pin programming header (ICSP1) on the ARPIE main board. The CP2102 adaptor 
 uses a four pin lead (made up of individual 1 pin cables). These connect to pins 2,3,4,5 on the  header (pin 1 is marked on the board and is the one nearest the back edge of the device. On the photos below I used the wires  as follows<br>
 <br>
-* GREEN WIRE - Ground (GND on programmer, pin 5 on game board header)
-* YELLOW WIRE - Serial Receive (RXD on programmer, pin 2 on game board header)
-* WHITE WIRE - Serial Transmit (TXD on programmer, pin 3 on game board header)
-* BLUE WIRE - Power (5V on programmer, pin 4 on game board header)
+* GREEN WIRE - Ground (GND on programmer, pin 5 on board header)
+* YELLOW WIRE - Serial Receive (RXD on programmer, pin 2 on board header)
+* WHITE WIRE - Serial Transmit (TXD on programmer, pin 3 on board header)
+* BLUE WIRE - Power (5V on programmer, pin 4 on board header)
 <br>
 <br>
 If your wires have different colours, use any convention you like. If your lead has a single 6 pin plug then connect this to the header. It might be neccessary to remove the control surface PCB to access the header and reset button. The control surface does not need to be attached during programming.<br>
@@ -24,6 +24,7 @@ Before programming ensure that
 * All MIDI leads are disconnected
 * The ARPIE is powered by DC supply or battery
 * The ARPIE is switched ON
+<br>
 <br>
 Use the Arduino environment with Board Type "Arduino Duemilanova w/ATMega 328" to upload to the board. As soon as the status bar in the Arduino environment shows "Uploading" press the reset button on the main  board. Within a second or two the green "data" light on the programmer should illuminate and within a few more seconds you should have a "Done" message in the Arduino environment status bar.<br>
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/prog3.JPG?raw=true">
