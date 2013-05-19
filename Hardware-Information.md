@@ -16,7 +16,8 @@
 * IC5 - 7805 +5V regulator TO-220
 * X1 - 16MHz low profile crystal
 * 2 off 74HC595D shift register SOIC16 (Pre-soldered to control surface PCB in standard kit)
-* 2 off 100nF ceramic cap 0805(Pre-soldered to control surface PCB in standard kit)* 3 off 8-pin DIL socket
+* 2 off 100nF ceramic cap 0805(Pre-soldered to control surface PCB in standard kit)
+* 3 off 8-pin DIL socket
 * 1 off 28-pin DIL socket
 * 1 off 2x10 0.1" DIL Female connector
 * 1 off 2x10 0.1" DIL Male connector long pins (~27mm)
