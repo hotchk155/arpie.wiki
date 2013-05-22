@@ -3,7 +3,7 @@ If you wish to run on a PP3 battery: Insert the battery and ensure nothing is co
 
 If you wish to run on a DC suppy: Ensure the supply is a centre-positive 2.1mm barrel with a voltage of between 7 and 24V
 
-Switch on power using the s on the left edge of the lower board. Slide the switch towards the back to switch on.
+Switch on power using the slide switch on the left edge of the lower board. Slide the switch towards the back to switch on.
 
 * Power indicator LED3 should light immediately
 * Within a couple of seconds all blue LEDs should illuminate and the CLK indicator LED should start blinking
