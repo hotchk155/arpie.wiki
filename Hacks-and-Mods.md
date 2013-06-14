@@ -1,4 +1,4 @@
-Clock Output Mod (From Dave in IE)
+# Clock Output Mod (From Dave in IE)
 
 "I was thinking of how to get timing info in to the modular and I'm REALLY happy with the results!!! Didn't want gate info as I wanted to be in sync with midi clock from the unit (I'm using it stand-alone at the moment) so there was a flashing 'Clock' LED and I had at it  
 
