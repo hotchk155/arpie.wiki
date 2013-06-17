@@ -1,0 +1,2 @@
+Q: How do I get at the battery to change it?
+A: You only need to remove the 4 screws holding the top PCB to the pillars. The connector can simply be disconnected from its socket allowing access to the battery holder. Just take care to insert the connector pins in the correct holes when re-assembling it.
