@@ -14,3 +14,4 @@ Thanks to Dave in Ireland! from [http://www.muffwiggler.com/forum/viewtopic.php?
 From Simon Reimers
 > by the way just printed (PLA-transparent) out this...
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/simons_case.jpg"><br>
+<img src="https://raw.github.com/hotchk155/arpie/master/docs/images/simons_case2.jpg"><br>
