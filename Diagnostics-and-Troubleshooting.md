@@ -74,6 +74,7 @@ If the top (control) board is not working correctly, or at all, here are some di
 CLK, DAT, KS1, LD1, LD2, LD3, LD4, STR, SW1, KS2<br>
 VCC, VCC, GND, GND, GND, GND, GND, GND, UN1, UN2<br>
 <br>
+
 ### Device does not receive MIDI notes/external synch
 * Ensure that the ARPIE input channel is set correctly 
 * Ensure that controller device is set up to send notes/synch and (for notes) that the send channel on the controller matches the input channel on the ARPIE
