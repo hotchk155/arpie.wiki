@@ -5,6 +5,7 @@ Note: The control surface PCB has two pre-soldered SMT ICs and two 0805 capacito
 Note: If you have the newer Revision 3 PCB you will have, in addition to the above, another three 1N4001 diodes (total of 4) and an additional 6 way female pin header strip.<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit3.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit4.JPG">
+The high-brightness blue LEDs in current kits look different to the above (have a blue lens)<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit5.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit6.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit7.JPG">
