@@ -105,7 +105,7 @@ The symbol on the board indicates the anode hole with a + symbol.
 Next we'll solder the 20 way and 6 way sockets. Again it helps to use gravity to hold the parts in place while soldering. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B318.JPG?raw=true">
 
-Now solder the four 1N4001 rectifier diodes D3, D4, D5, D6. Bend these like we did with the vertically mounted resistors. To match the photograph, locate the silver anode stripe on the body of the diode, then bend the leg on the opposite end, so we can mount the stripe flush against the board as shown below. All four diodes have the same orientation and they **must** be soldered the correct way around. **WARNING: You can damage your kit and/or DC power supply if you solder any diodes the wrong way around!**<br>
+Now solder the four 1N4001 rectifier diodes D3, D4, D5, D6. Bend these like we did with the vertically mounted resistors. To match the photograph, locate the silver anode stripe on the body of the diode, then bend the leg on the opposite end, so we can mount the stripe flush against the board as shown below. All four diodes have the same orientation and they **must** be soldered the correct way around. **WARNING: You can damage your kit and/or DC power supply if you solder any of these four diodes the wrong way around!**<br>
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B319.JPG?raw=true">
 
 Now solder the DC power socket, starting by soldering just one pin then checking and adjusting the position before soldering the remaining two pins
@@ -114,8 +114,7 @@ Now solder the DC power socket, starting by soldering just one pin then checking
 Place the 3 MIDI sockets in their holes and turn the board over. Start by soldering just the pins that are closest to the edge of the board, so you can ensure it is flush to the board (Its important the the sockets are flat to the board to reduce strain on the solder connections when plugging/unplugging cables). When you are happy the sockets are flush, solder all remaining pins.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B321.JPG?raw=true">
 
-
-Now add the voltage regulator, as shown
+Now add the voltage regulator. This part must be soldered the right way around. The metal tab lines up with the marking on the board as shown in the photo below.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B322.JPG?raw=true">
 
 Fit the battery holder, passing the M2.5 bolts through the holes in the battery holder and corresponding holes in the board.
@@ -144,3 +143,5 @@ Now use four M3 bolts to attach the four 25mm threaded pillars to the four corne
 
 Attach the rubber feet to the underneath of the board as shown. These are important to stop ARPIE scratching surfaces on which it is placed.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B330.JPG?raw=true">
+<br>
+Now lets move on to the [Control Surface](https://github.com/hotchk155/arpie/wiki/Build-Instructions-(Control-Surface))
