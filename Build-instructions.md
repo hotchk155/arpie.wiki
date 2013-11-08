@@ -1,0 +1,1 @@
+There are two versions of the main PCB which have slightly different build instructions. Please check the main board revision number (on the back of the black PCB below "arpie" graphic) and select from:
