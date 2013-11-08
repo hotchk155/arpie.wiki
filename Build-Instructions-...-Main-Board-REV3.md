@@ -144,4 +144,4 @@ Now use four M3 bolts to attach the four 25mm threaded pillars to the four corne
 Attach the rubber feet to the underneath of the board as shown. These are important to stop ARPIE scratching surfaces on which it is placed.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B330.JPG?raw=true">
 <br>
-Now lets move on to the [Control Surface](https://github.com/hotchk155/arpie/wiki/Build-Instructions---Control-Surface)
+Now lets move on to the [Control Surface](https://github.com/hotchk155/arpie/wiki/Build-Instructions-...-Control-Surface)
