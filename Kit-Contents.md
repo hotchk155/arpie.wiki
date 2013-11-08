@@ -7,7 +7,6 @@ This page shows the contents of the ARPIE standard kit. Please note some items m
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit4.JPG">
 <br>Note: The high-brightness blue LEDs in current kits look different to the above (have a blue lens)<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit5.JPG">
-<br>Note: Current kit comes with 13 180 degree tactile switches plus one 90 degree switch<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit6.JPG">
 <br>Note: Current kit comes with 13 of these switches plus one 90 degree switch<br><img 
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit7.JPG">
