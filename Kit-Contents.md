@@ -1,11 +1,11 @@
 This page shows the contents of the ARPIE standard kit. Please note some items may vary in appearance from the photographs below<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit.JPG">
-Note: The control surface PCB has two pre-soldered SMT ICs and two 0805 capacitors on the reverse side<br>
+<br>Note: The control surface PCB has two pre-soldered SMT ICs and two 0805 capacitors on the reverse side<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit2.JPG">
-Note: If you have the newer Revision 3 PCB you will have, in addition to the above, another three 1N4001 diodes (total of 4) and an additional 6 way female pin header strip.<br>
+<br>Note: If you have the newer Revision 3 PCB you will have, in addition to the above, another three 1N4001 diodes (total of 4) and an additional 6 way female pin header strip.<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit3.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit4.JPG">
-The high-brightness blue LEDs in current kits look different to the above (have a blue lens)<br>
+<br>The high-brightness blue LEDs in current kits look different to the above (have a blue lens)<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit5.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit6.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit7.JPG">
