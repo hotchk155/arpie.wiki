@@ -5,9 +5,10 @@ This page shows the contents of the ARPIE standard kit. Please note some items m
 <br>Note: If you have the newer Revision 3 PCB you will have, in addition to the above, another three 1N4001 diodes (total of 4) and an additional 6 way female pin header strip.<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit3.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit4.JPG">
-<br>The high-brightness blue LEDs in current kits look different to the above (have a blue lens)<br>
+<br>Note: The high-brightness blue LEDs in current kits look different to the above (have a blue lens)<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit5.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit6.JPG">
+<br>Note: Current kit comes with 13 180 degree tactile switches plus one 90 degree switch<br>
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit7.JPG">
 <img src="https://raw.github.com/hotchk155/arpie/master/docs/images/kit8.JPG">
 <br>
