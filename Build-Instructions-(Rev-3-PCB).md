@@ -102,10 +102,10 @@ Next up, its the two electrolytic capacitors (C7 and C8). These have a specific 
 The symbol on the board indicates the anode hole with a + symbol.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01878.jpg?raw=true">
 
-Next we'll solder the 20 way and 6 ways sockets. Again it helps to use gravity to hold the parts in place while soldering. 
+Next we'll solder the 20 way and 6 way sockets. Again it helps to use gravity to hold the parts in place while soldering. 
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B318.JPG?raw=true">
 
-Now solder the four 1N4001 rectifier diodes D3, D4, D5, D6. Bend these like we did with the vertically mounted resistors. To match the photograph, locate the silver anode stripe on the body of the diode, then bend the leg on the opposite end, so we can mount the stripe flush against the board as shown below. All four diodes have the same orientation and they **must** be soldered the correct way around.
+Now solder the four 1N4001 rectifier diodes D3, D4, D5, D6. Bend these like we did with the vertically mounted resistors. To match the photograph, locate the silver anode stripe on the body of the diode, then bend the leg on the opposite end, so we can mount the stripe flush against the board as shown below. All four diodes have the same orientation and they **must** be soldered the correct way around. **WARNING: You can damage your kit and/or DC power supply if you solder any diodes the wrong way around!**<br>
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B319.JPG?raw=true">
 
 Now solder the DC power socket, starting by soldering just one pin then checking and adjusting the position before soldering the remaining two pins
