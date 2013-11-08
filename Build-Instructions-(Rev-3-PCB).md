@@ -87,36 +87,36 @@ The symbol on the PCB aligns with the D-shape package. Make sure you align it co
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01868.jpg?raw=true">
 
 The transistor will stand a few mm above the board when soldered. Avoid overheating the transistor when soldering it.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01870.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B314.JPG?raw=true">
 
-Now solder one of the 6mm tactile switches to the RESET button position making sure its flush to the board (once again it helps to start by soldering just 2 opposite corner legs then checking position and adjusting if needed before soldering the other legs)
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01871.jpg?raw=true">
+Add the 6 pin programming header. Again it helps to invert the board and let its weight hold the strip in place while you solder one pin, ensure it is straight, then solder the others.
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B315.JPG?raw=true">
 
-**NOTE** A 6-pin header strip is provided that can be soldered to position ICSP1 (next to the reset switch). This allows a programmer to be plugged in to the board to upload new firmware to ARPIE without removing the microcontroller (although the control surface will need to be removed). If you dont have a programmer you may want to leave it off - you can always come back and add it later.
+
+Now solder the reset switch making sure it is flush to the board (once again it helps to start by soldering just 2 opposite corner legs then checking position and adjusting if needed before soldering the other legs)
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B316.JPG?raw=true">
 
 Next up, its the two electrolytic capacitors (C7 and C8). These have a specific polarity to observe. The anode (+) is the longer leg and also the capacitor package has a white band marking the cathode. 
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01877.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B317.JPG?raw=true">
 
 The symbol on the board indicates the anode hole with a + symbol.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01878.jpg?raw=true">
 
-Next we'll solder the 20 way socket. Again it helps to use gravity to hold the part in place while soldering. 
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01879.jpg?raw=true">
+Next we'll solder the 20 way and 6 ways sockets. Again it helps to use gravity to hold the parts in place while soldering. 
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B318.JPG?raw=true">
 
-Start with soldering just 1 centre pin, then turn the board over and ensure the socket is flush to the board and parallel to the bottom edge of the board. This is vital for it to mate up correctly with the connector on the control surface board.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01881.jpg?raw=true">
+Now solder the four 1N4001 rectifier diodes D3, D4, D5, D6. Bend these like we did with the vertically mounted resistors. To match the photograph, locate the silver anode stripe on the body of the diode, then bend the leg on the opposite end, so we can mount the stripe flush against the board as shown below. All four diodes have the same orientation and they **must** be soldered the correct way around.
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B319.JPG?raw=true">
 
 Now solder the DC power socket, starting by soldering just one pin then checking and adjusting the position before soldering the remaining two pins
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01883.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B320.JPG?raw=true">
 
-Place the 3 MIDI sockets in their holes and turn the board over. 
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01886.jpg?raw=true">
+Place the 3 MIDI sockets in their holes and turn the board over. Start by soldering just the pins that are closest to the edge of the board, so you can ensure it is flush to the board (Its important the the sockets are flat to the board to reduce strain on the solder connections when plugging/unplugging cables). When you are happy the sockets are flush, solder all remaining pins.
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B321.JPG?raw=true">
 
-Start by soldering just the 2 centre pins of each socket so you can ensure it is flush to the board (Its important the the sockets are flat to the board to reduce strain on the solder connections when plugging/unplugging cables). When you are happy the sockets are flush, solder all remaining pins.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01887.jpg?raw=true">
 
 Now add the voltage regulator, as shown
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01891.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B322.JPG?raw=true">
 
 Fit the battery holder, passing the three M2.5 bolts through the holes in the battery holder and corresponding holes in the board.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01894.jpg?raw=true">
