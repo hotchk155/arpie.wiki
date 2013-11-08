@@ -29,7 +29,7 @@ Lets continue solder all the resistors that are fitted flat to the board. These 
 Your board should now look like this
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B304.JPG?raw=true">
 
-Now lets add the 1N4148 small signal diodes, D1 and D2. These are small signal diodes in a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board.<br>
+Now lets add the 1N4148 small signal diodes, D1 and D2. These have tiny orange and black glass packages. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board.<br>
 Unlike resistors, diodes DO have a polarity and need to be soldered a specific way around. Both the diode and the symbol representing its location on the PCB show a thick line marking one end of the diode (the Cathode)<br>
 Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron!
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B305.JPG?raw=true">
@@ -42,7 +42,7 @@ Solder the four 100nF ceramic capacitors (C1, C2, C3, C4). These have a "104" co
 
 **NOTE:** An additional 100nF capacitor is provided that can optionally be soldered into position C9. This capacitor allows certain types of programmer to automatically reset the microcontroller for firmware uploads (so the RESET button does not need to be pressed manually). However not all programmers implement auto-reset and those that do can reset the microcontroller at inopportune times (such as when another USB device is plugged in to the computer). If in doubt, leave C9 off the board... you can always add it later.
 
-Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins.
+Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins.<br>
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B308.JPG?raw=true">
 
 Now we will solder the diagnostic LEDs (LED1, LED2, LED3) to the board. I used green LEDs on the base board  and red LEDs on the control surface but feel free to mix and match the red and green LEDs as you like (but I advise against mixing them with the blue LEDs since those have quite different characteristics).
