@@ -1,24 +1,24 @@
 When soldering a PCB, it generally helps to solder lower height components first. This stops the taller components getting in the way while we are working, and it lets us hold components in place for soldering by turning the board upside down on a flat surface and letting gravity be our third hand!
 
 We will start with the base PCB (Printed Circuit Board), as shown below
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01828.JPG?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B300.JPG?raw=true">
 
 Lets solder resistors R1, R2, R3 and R4. These are 220 ohm resistors which have a colour code of red-red-brown. In your kit the tape holding each set of resistors has been labelled with the resistor value.
 Lets start by separating the four resistors from their tape and bending the legs as shown
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01830.jpg?raw=true">
 
 Take a 220 ohm resistor and pass the legs through the holes in the board for resistor R1 (Resistors do not have a specific polarity and can be soldered "either way round"). 
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/DSC01833.JPG?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B301.JPG?raw=true">
 
 Push the resistor flush to the board and bend the legs out slightly to hold it in place while you turn the board over to solder them.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01834.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B302.JPG?raw=true">
 
 Before you start soldering, make sure the tip of your iron is clean and up to temperature. Melt a little solder on to the tip to "tin" it. Use a soldering sponge or wire wool tip cleaner to remove excess solder leaving a thin bright silvery coating on the tip. 
 
 Bring the tip of the iron to where the leg of the resistor emerges from the hole and, at the same time, bring the end of your solder wire to where the iron tip,resistor leg, and PCB hole all meet each other. Don't melt the solder directly on to the tip of the iron but rather melt it at the point where the iron tip touches the component leg. This should not longer than about 2-3 seconds. After applying the solder, remove the solder wire and continue to apply heat to the joint for about 1 second. You should see that the molten solder gets "sucked" into the plated PCB hole, forming a good  connection. Now remove heat and allow the joint to cool naturally for a few seconds (don't blow on it). The final joint should be bright and shiny, not dull or grey.
 
 Use your wire wool tip cleaner or sponge to keep the tip of the iron clean. Clean excess solder from the tip every time you make a solder joint and re-tin it frequently. A clean, well tinned tip is the key to making good consistent solder joints.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01835.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B303.JPG?raw=true">
 
 Lets continue solder all the resistors that are fitted flat to the board. These are 
 * R1, R2, R3, R4 - 220 Ohm (red-red-brown code) resistor
@@ -27,23 +27,23 @@ Lets continue solder all the resistors that are fitted flat to the board. These 
 * R11, R12, R19, R20 - 1 kOhm (brown-black-red code) resistor
 
 Your board should now look like this
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01839.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B304.JPG?raw=true">
 
-Now lets add the diodes. Unlike resistors, diodes DO have a polarity and need to be soldered a specific way around. Both the diode and the symbol representing its location on the PCB show a thick line marking one end of the diode (the Cathode)
-* D1 and D2 are small signal diodes in a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board. Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron.
-* D3 is a larger rectifier diode in a black and silver package. The same principle applies for aligning and fitting it.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01841.jpg?raw=true">
+Now lets add the 1N4148 small signal diodes, D1 and D2. These are small signal diodes in a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board.<br>
+Unlike resistors, diodes DO have a polarity and need to be soldered a specific way around. Both the diode and the symbol representing its location on the PCB show a thick line marking one end of the diode (the Cathode)<br>
+Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron!
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B305.JPG?raw=true">
 
 Next we will add the crystal (X1) and the two 33pF ceramic capacitors C5 and C6 (These are marked with the code "33")
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01846.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B306.JPG?raw=true">
 
 Solder the four 100nF ceramic capacitors (C1, C2, C3, C4). These have a "104" code. 
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01847.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B307.JPG?raw=true">
 
 **NOTE:** An additional 100nF capacitor is provided that can optionally be soldered into position C9. This capacitor allows certain types of programmer to automatically reset the microcontroller for firmware uploads (so the RESET button does not need to be pressed manually). However not all programmers implement auto-reset and those that do can reset the microcontroller at inopportune times (such as when another USB device is plugged in to the computer). If in doubt, leave C9 off the board... you can always add it later.
 
 Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01849.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B308.JPG?raw=true">
 
 Now we will solder the diagnostic LEDs (LED1, LED2, LED3) to the board. I used green LEDs on the base board  and red LEDs on the control surface but feel free to mix and match the red and green LEDs as you like (but I advise against mixing them with the blue LEDs since those have quite different characteristics).
 
@@ -54,16 +54,16 @@ Note the symbol printed on the PCB clearly marks which hole is for the anode (+)
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01853.jpg?raw=true">
 
 Solder the LEDs nice and flush to the board as shown.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01854.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B309.JPG?raw=true">
 
 Now we will add the IC (integrated circuit) sockets. These have a little notch at one end which indicates "this way up". You will also see the IC symbol on the board show a similar notch marking. Place the socket in the holes, aligning the notches. Strictly speaking a socket will work either way round, but the notch is a convention, there to help you when you come to insert the IC's into the sockets.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01856.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B310.JPG?raw=true">
 
 I recommend fitting the IC sockets one at a time. Turn the board over and solder two opposite corner pins of the socket. Now check the socket is flush against the board (you can re-heat the solder and press down if you need to adjust it). Once the socket is flush on the board, solder the remaining pins.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01859.jpg?raw=true">
 
 Solder the three 8 pin sockets and the large 28 pin socket. Note that sockets are not strictly essential since we could solder the ICs directly to the board. However sockets allow us to easily replace an IC and also save them from the soldering heat (IC's can be heat sensitive). Since IC's tend to be the most expensive and sensitive components of a circuit, it is always a good idea to invest in sockets for them.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01860.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B311.JPG?raw=true">
 
 We still have some resistors to solder. We have left them until now because we will solder them in a vertical arrangement. The remaining resistors are
 
@@ -75,10 +75,10 @@ We prepare them by bending one leg as shown below
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01861.jpg?raw=true">
 
 Use the outlines printed on the board as a guideline to put the longer leg through the hole marked for the body of the resistor as shown below.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01864.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B312.JPG?raw=true">
 
 The component outlines alternate the orientation of each vertical resistor. This helps prevent the legs of the resistors touching each other.
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01865.jpg?raw=true">
+<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/B313.JPG?raw=true">
 
 Now we'll solder the transistor TR1. This is a small black component with three legs, and a D-shaped case, which helps us to correctly orient the legs. Start by slightly bending out the centre leg as shown.
 <img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01867.jpg?raw=true">
