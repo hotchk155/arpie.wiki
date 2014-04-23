@@ -39,6 +39,25 @@
 * 1 off Control surface PCB
 * 1 off Main PCB
 
+### Header Pins Labels
+* KS2 - Data Switches Return*
+* SW1 - Hold button (Single switch, grounded when pushed, use pullup)
+* ENA - LED enable*
+* LD4 - HOLD LED (Single LEDS: input active HIGH, use series resistor)
+* LD3 - TX LED
+* LD2 - CLK LED
+* LD1 - RX LED
+* KS1 - Menu Switches Return*
+* DAT - Shift data*
+* SCK - Shift clock*
+* UN2 - Unassigned Digital Pin 11/PWM (PB3) use for your own hacks!
+* UN1 - Unassigned Digital Pin 14/Analog pin A0 (PC0) use for your own hacks!
+* GND - Ground
+* VCC - +5V
+
+(*) KS1/KS2/ENA/DAT/SCK<br>
+Keys and LEDs are scanned by two 74HC595 shift registers. A single HIGH bit is clocked in (DAT/SCK) then clocked along all 16 shift register outputs in turn. For any output position ENA is pulled low to illuminate the associated LED and KS1 returns HIGH (pulldown needed) if associated menu button is down and KS2 returns HIGH (pulldown needed) if associated menu button is pressed. SCK is connected to both shift and store clock pins of both registers so a clock cycle is needed before the input pulse appears at the first output.<br>
+
 ### Schematics
 * Please check the github repo for EAGLE design files
 <img src="https://raw.github.com/hotchk155/arpie/master/hardware/main_sch.png">
