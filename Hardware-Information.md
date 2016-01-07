@@ -6,7 +6,7 @@
 * R9, R10, R13 - 10k carbon film resistor		
 * C5, C6 - 33pF ceramic capacitor 2.5mm pitch
 * C1, C2, C3, C4, C9 - 100nF ceramic capacitor 2.5mm pitch
-* C7, C8 - 4u7 electrolytic capacitor
+* C7, C8 - 4.7uF electrolytic capacitor
 * D1, D2 - 1N4148 small signal diode
 * D3 - 1N4001 rectifier diode
 * TR1 - 2N3904 general purpose NPN switching transistor
